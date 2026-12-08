@@ -101,6 +101,7 @@
   "chat.implicitContext.includeActiveEditor": false,
   "chatgpt.commentCodeLensEnabled": false,
   "chatgpt.followUpQueueMode": "steer",
+  "claudeCode.newLook": true,
   "claudeCode.preferredLocation": "panel",
   "claudeCode.hideOnboarding": true,
 
