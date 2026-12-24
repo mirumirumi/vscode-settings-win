@@ -9,6 +9,7 @@
   "workbench.editor.empty.hint": "hidden",
   "workbench.editor.enablePreview": false,
   "workbench.editor.useModal": "off",
+  "workbench.editor.titleScrollbarVisibility": "hidden",
   "workbench.activityBar.location": "hidden",
   "workbench.browser.showInTitleBar": false,
   "workbench.layoutControl.enabled": false,
