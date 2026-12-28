@@ -595,6 +595,50 @@
             "fontStyle": "",
           },
         },
+
+        // Markdown（見出しのレベルごとの色。テーマは全レベル同じ色なので上書きしてる
+        {
+          "scope": "heading.1.markdown entity.name.section.markdown",
+          "settings": {
+            "foreground": "#bae67e",
+            "fontStyle": "bold",
+          },
+        },
+        {
+          "scope": "heading.2.markdown entity.name.section.markdown",
+          "settings": {
+            "foreground": "#ff8f40",
+            "fontStyle": "bold",
+          },
+        },
+        {
+          "scope": "heading.3.markdown entity.name.section.markdown",
+          "settings": {
+            "foreground": "#ffcc66",
+            "fontStyle": "bold",
+          },
+        },
+        {
+          "scope": "heading.4.markdown entity.name.section.markdown",
+          "settings": {
+            "foreground": "#95e6cb",
+            "fontStyle": "bold",
+          },
+        },
+        {
+          "scope": "heading.5.markdown entity.name.section.markdown",
+          "settings": {
+            "foreground": "#d4bfff",
+            "fontStyle": "bold",
+          },
+        },
+        {
+          "scope": "heading.6.markdown entity.name.section.markdown",
+          "settings": {
+            "foreground": "#77a8d9",
+            "fontStyle": "bold",
+          },
+        },
       ],
     },
   },
