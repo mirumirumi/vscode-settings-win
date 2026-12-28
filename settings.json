@@ -595,4 +595,5 @@
       ],
     },
   },
+  "explorer.confirmPasteNative": false,
 }
