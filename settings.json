@@ -1,4 +1,11 @@
 {
+  "window.menuBarVisibility": "compact",
+  "window.customMenuBarAltFocus": false,
+  "workbench.enableExperiments": false,
+  "update.titleBar": false,
+  "update.showReleaseNotes": true,
+  "security.workspace.trust.untrustedFiles": "open",
+
   "workbench.experimental.modernUI": true,
   "workbench.colorTheme": "Mayukai Reversal",
   "workbench.tree.indent": 13,
@@ -89,6 +96,7 @@
   "github.copilot.enable": { "*": false },
   "github.copilot.chat.terminalChatLocation": "terminal",
   "github.copilot.chat.codesearch.enabled": true,
+  "chat.tips.enabled": false,
   "chat.fontSize": 15,
   "chat.agent.enabled": true,
   "chat.notifyWindowOnConfirmation": "off",
@@ -106,6 +114,10 @@
   "claudeCode.newLook": true,
   "claudeCode.preferredLocation": "panel",
   "claudeCode.hideOnboarding": true,
+  "claudeCode.focusView": true,
+  "claudeCode.transcriptWidth": "narrow",
+  "claudeCode.attachOpenFile": false,
+  "claudeCode.attachSelection": false,
 
   "html.autoClosingTags": true,
   "htmltagwrap.tag": "strong",
